@@ -1,0 +1,12 @@
+,url,label,domain,url_length
+count,160166,160166,160166,160166.0
+unique,160163,2,136298,
+top,https://storage.cloud.google.com/1lordman1man3/kelmanco.html#email=info@domain.tld,legitimate,docs.google.com,
+freq,3,100000,3387,
+mean,,,,36.84232608668506
+std,,,,102.4634447959455
+min,,,,11.0
+25%,,,,18.0
+50%,,,,22.0
+75%,,,,36.0
+max,,,,25523.0
